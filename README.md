@@ -1,99 +1,42 @@
-<!-- ========================= BANNER ========================= -->
+<!-- ========================= ANIMATED HEADER ========================= -->
 <p align="center">
-  <img src="https://i.ibb.co/4W3Vbz2/backend-dark-tech-banner.png" 
-       alt="Parshuram Panchal - Software Engineer Banner" width="100%" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:080c10,50:0f1b24,100:aaff00&height=190&section=header&text=Parshuram%20Panchal&fontSize=46&fontColor=e2e8f0&fontAlignY=38&desc=Software%20Developer%20%7C%20Python%20Backend%20%26%20AI%20Systems&descAlignY=62&descColor=aaff00&animation=fadeIn" width="100%" />
 </p>
 
-<h1 align="center">Hi 👋, I'm PARSHURAM PANCHAL</h1>
-<h3 align="center">Software Engineer | Java | Python | Backend | ML | Linux | DSA</h3>
+<p align="center">
+  <a href="https://parshurampanchal.github.io/portfolio">
+    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=18&duration=3000&pause=1000&color=AAFF00&center=true&vCenter=true&width=680&lines=Full-Stack+%26+Python+Backend+Developer;Building+Scalable+REST+APIs+with+FastAPI+%26+Flask;Exploring+Agentic+AI%2C+LangGraph+%26+Production+RAG;MCA+Graduate+(7.96+CGPA)+%7C+Pune%2C+India" alt="Typing SVG" />
+  </a>
+</p>
 
-<img align="right" alt="Coding" width="350" src="https://cdn.dribbble.com/users/1162077/screenshots/3848914/programmer.gif">
-
----
-
-<!-- ========================= ABOUT ME ========================= -->
-### 🚀 About Me  
-- 🧑‍💻 Passionate **Software Engineer** focused on backend development  
-- 🔥 Strong in **Java, Python, Linux, Data Structures & Algorithms**  
-- 🤖 Built real-world projects like **AI/ML E-Quiz Generator**  
-- 🐧 Love working with **Linux**, APIs, and performance optimization  
-- 📚 Currently exploring **System Design, Distributed Systems & DevOps fundamentals**  
-- 📫 Reach me at **parshurambussiness@gmail.com**  
-- 📄 My Resume: *Add your link*  
-- ⚡ Fun fact: I love cricket more than coding — but I code like I’m scoring centuries!
-
----
-
-<!-- ========================= CONNECT ========================= -->
-### 🌐 Connect with Me  
-<p align="left">
-<a href="https://linkedin.com/in/parshuram-balaji-panchal-" target="_blank">
-  <img src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" width="40" />
-</a>
-<a href="https://twitter.com/parshurampanch2" target="_blank">
-  <img src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/twitter.svg" width="40" />
-</a>
-<a href="https://instagram.com/parshurampanchall" target="_blank">
-  <img src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg" width="40" />
-</a>
+<!-- ========================= QUICK ACTION BADGES ========================= -->
+<p align="center">
+  <a href="https://parshurampanchal.github.io/portfolio" target="_blank">
+    <img src="https://img.shields.io/badge/Live_Portfolio-080c10?style=for-the-badge&logo=vercel&logoColor=aaff00" />
+  </a>
+  <a href="https://parshurampanchal.github.io/portfolio/Parshuram_Panchal_Software_Developer_Resume.pdf" target="_blank">
+    <img src="https://img.shields.io/badge/Download_Resume-aaff00?style=for-the-badge&logo=readthedocs&logoColor=080c10" />
+  </a>
+  <a href="https://www.linkedin.com/in/parshuram-balaji-panchal-/" target="_blank">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+  </a>
+  <a href="mailto:parshurampanchal789@gmail.com">
+    <img src="https://img.shields.io/badge/Email_Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />
+  </a>
 </p>
 
 ---
 
-<!-- ========================= LANGUAGES & TOOLS ========================= -->
-### 🛠️ Languages & Tools  
-<p>
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" width="45"/>
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" width="45"/>
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" width="45"/>
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" width="55"/>
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" width="45"/>
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original-wordmark.svg" width="45"/>
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original-wordmark.svg" width="55"/>
-<img src="https://www.vectorlogo.zone/logos/google_cloud/google_cloud-icon.svg" width="45"/>
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/c/c-original.svg" width="45"/>
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" width="45"/>
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" width="45"/>
-</p>
+### 👨‍💻 About Me
 
----
-
-<!-- ========================= PROJECTS ========================= -->
-## 📌 Projects  
-
-### 🔹 **AI/ML Powered E-Quiz Generator**  
-- NLP-driven quiz creation using Scikit-learn  
-- REST API backend (Flask + MySQL)  
-- Optimized API to **<120ms response time**  
-- Deployed on Linux with logs & monitoring  
-**Tech:** Python, Flask, ML, MySQL, Linux  
-
----
-
-### 🔹 **Linux System Resource Monitor**  
-- CLI tool for CPU, RAM, Disk usage  
-- Alerts + logging + process monitoring  
-**Tech:** Python, Bash, Linux  
-
----
-
-<!-- ========================= GITHUB STATS FIXED ========================= -->
-## 📊 GitHub Stats (Working & Updated)
-
-<!-- Primary: Top languages & main stats -->
-<p>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=USERNAME&layout=compact&theme=tokyonight" alt="Top Languages" />
-  <img src="https://github-readme-stats.vercel.app/api?username=USERNAME&show_icons=true&theme=tokyonight" alt="GitHub Stats" />
-</p>
-
-<!-- Streak / contribution graph (try primary then fallback) -->
-<p>
-  <!-- Primary streak (demolab) -->
-  <img src="https://streak-stats.demolab.com?user=USERNAME&theme=tokyonight" alt="GitHub Streak" />
-
-  <!-- Fallback: shields for followers & stars (always visible) -->
-  <br/>
-  [![Followers](https://img.shields.io/github/followers/USERNAME?label=Followers&style=social)](https://github.com/USERNAME)
-  [![Stars](https://img.shields.io/github/stars/USERNAME?style=social)](https://github.com/USERNAME?tab=stars)
-</p>
-
+```python
+class ParshuramPanchal:
+    def __init__(self):
+        self.role = "Software Developer (Full-Stack & Python Backend)"
+        self.location = "Pune, Maharashtra, India"
+        self.education = "MCA (7.96 CGPA) — DES Pune University"
+        self.current_role = "Full-Stack Developer @ Smarty Digital"
+        self.past_experience = "Software Engineer Intern @ Latmatrix (Backend Lead)"
+        self.currently_building = "OpsAgent — Stateful Multi-Agent AI Operations Engine"
+        self.open_to = ["Python Backend", "Full-Stack Developer", "AI/ML Engineer"]
+        self.fun_fact = "I love cricket as much as coding — always aiming for a clean century."
