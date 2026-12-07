@@ -1,0 +1,111 @@
+<svg fill="none" viewBox="0 0 900 280" width="900" height="280" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#080c10" />
+      <stop offset="60%" stop-color="#0d131a" />
+      <stop offset="100%" stop-color="#0a1612" />
+    </linearGradient>
+    <linearGradient id="accentLine" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#aaff00" stop-opacity="0" />
+      <stop offset="30%" stop-color="#aaff00" stop-opacity="0.9" />
+      <stop offset="70%" stop-color="#00e5ff" stop-opacity="0.9" />
+      <stop offset="100%" stop-color="#00e5ff" stop-opacity="0" />
+    </linearGradient>
+    <filter id="glow">
+      <feGaussianBlur stdDeviation="3" result="blur" />
+      <feMerge>
+        <feMergeNode in="blur" />
+        <feMergeNode in="SourceGraphic" />
+      </feMerge>
+    </filter>
+  </defs>
+
+  <style>
+    .mono { font-family: 'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; }
+    .sans { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; }
+    .line { opacity: 0; animation: fadeInUp 0.5s ease forwards; }
+    .l1 { animation-delay: 0.2s; }
+    .l2 { animation-delay: 0.8s; }
+    .l3 { animation-delay: 1.4s; }
+    .l4 { animation-delay: 2.0s; }
+    .l5 { animation-delay: 2.6s; }
+    .l6 { animation-delay: 3.2s; }
+    .cursor { animation: blink 1s step-end infinite; }
+    .pulse { animation: pulseDot 2s ease-in-out infinite; }
+    .scan { animation: scanMove 6s linear infinite; }
+
+    @keyframes fadeInUp {
+      from { opacity: 0; transform: translateY(6px); }
+      to   { opacity: 1; transform: translateY(0); }
+    }
+    @keyframes blink {
+      0%, 100% { opacity: 1; }
+      50%      { opacity: 0; }
+    }
+    @keyframes pulseDot {
+      0%, 100% { opacity: 1; r: 4.5; }
+      50%      { opacity: 0.35; r: 3.2; }
+    }
+    @keyframes scanMove {
+      0%   { transform: translateX(-900px); }
+      100% { transform: translateX(900px); }
+    }
+  </style>
+
+  
+  <rect x="2" y="2" width="896" height="276" rx="14" fill="url(#bgGrad)" stroke="#1e293b" stroke-width="1.5" />
+
+  
+  <g stroke="#aaff00" stroke-opacity="0.035" stroke-width="1">
+    <line x1="0" y1="80" x2="900" y2="80" />
+    <line x1="0" y1="140" x2="900" y2="140" />
+    <line x1="0" y1="200" x2="900" y2="200" />
+    <line x1="225" y1="38" x2="225" y2="278" />
+    <line x1="450" y1="38" x2="450" y2="278" />
+    <line x1="675" y1="38" x2="675" y2="278" />
+  </g>
+
+  
+  <path d="M2 16 C2 8.2 8.2 2 16 2 L884 2 C891.8 2 898 8.2 898 16 L898 38 L2 38 Z" fill="#111822" />
+  <line x1="2" y1="38" x2="898" y2="38" stroke="#1e293b" stroke-width="1" />
+  <rect class="scan" x="0" y="37" width="320" height="2" fill="url(#accentLine)" />
+
+  
+  <circle cx="24" cy="20" r="5.5" fill="#ff5f56" />
+  <circle cx="44" cy="20" r="5.5" fill="#ffbd2e" />
+  <circle cx="64" cy="20" r="5.5" fill="#27c93f" />
+
+  
+  <text x="450" y="24" text-anchor="middle" fill="#64748b" font-size="12" class="mono">parshuram@pune-node:~/production — zsh</text>
+
+  
+  <rect x="752" y="10" width="130" height="20" rx="10" fill="#aaff00" fill-opacity="0.1" stroke="#aaff00" stroke-opacity="0.35" />
+  <circle class="pulse" cx="766" cy="20" r="4.5" fill="#aaff00" filter="url(#glow)" />
+  <text x="778" y="24" fill="#aaff00" font-size="10.5" font-weight="600" class="mono">OPEN TO WORK</text>
+
+  
+  <text x="34" y="88" fill="#e2e8f0" font-size="34" font-weight="800" letter-spacing="-0.8" class="sans">PARSHURAM <tspan fill="#aaff00">PANCHAL</tspan></text>
+  <text x="34" y="114" fill="#94a3b8" font-size="14" class="mono">Software Developer · Python Backend &amp; AI Systems</text>
+
+  
+  <g class="mono" font-size="12.5">
+    <text x="34" y="148" class="line l1">
+      <tspan fill="#aaff00">➜</tspan> <tspan fill="#00e5ff">~</tspan> <tspan fill="#e2e8f0">docker compose up -d parshuram-stack</tspan>
+    </text>
+    <text x="34" y="170" class="line l2">
+      <tspan fill="#27c93f">[✔]</tspan> <tspan fill="#94a3b8">Container</tspan> <tspan fill="#e2e8f0">backend-api</tspan>   <tspan fill="#64748b">::</tspan> <tspan fill="#aaff00">Python · FastAPI · Flask · SQLAlchemy</tspan>
+    </text>
+    <text x="34" y="192" class="line l3">
+      <tspan fill="#27c93f">[✔]</tspan> <tspan fill="#94a3b8">Container</tspan> <tspan fill="#e2e8f0">data-layer</tspan>    <tspan fill="#64748b">::</tspan> <tspan fill="#00e5ff">MySQL · Firestore · Upstash Redis</tspan>
+    </text>
+    <text x="34" y="214" class="line l4">
+      <tspan fill="#27c93f">[✔]</tspan> <tspan fill="#94a3b8">Container</tspan> <tspan fill="#e2e8f0">ai-engine</tspan>     <tspan fill="#64748b">::</tspan> <tspan fill="#f59e0b">LangGraph · RAG · Scikit-learn · LLMs</tspan>
+    </text>
+    <text x="34" y="236" class="line l5">
+      <tspan fill="#27c93f">[✔]</tspan> <tspan fill="#94a3b8">Container</tspan> <tspan fill="#e2e8f0">cloud-infra</tspan>   <tspan fill="#64748b">::</tspan> <tspan fill="#e2e8f0">Docker · GCP · AWS Foundations</tspan>
+    </text>
+    <text x="34" y="258" class="line l6">
+      <tspan fill="#aaff00">➜</tspan> <tspan fill="#00e5ff">~</tspan> <tspan fill="#94a3b8">Status: Ready to ship production systems</tspan> <tspan class="cursor" fill="#aaff00">█</tspan>
+    </text>
+  </g>
+</svg>
