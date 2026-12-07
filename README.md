@@ -1,12 +1,7 @@
-<!-- ========================= HEADER ========================= -->
-<h1 align="center">Hi 👋, I'm Parshuram Panchal</h1>
-<p align="center">
-  <b>Software Developer · Python Backend & AI Systems</b>
-</p>
-
+<!-- ========================= SELF-HOSTED ANIMATED TERMINAL BANNER ========================= -->
 <p align="center">
   <a href="https://parshurampanchal.github.io/portfolio">
-    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=18&duration=3000&pause=1000&color=10B981&center=true&vCenter=true&width=680&lines=Full-Stack+%26+Python+Backend+Developer;Building+Scalable+REST+APIs+with+FastAPI+%26+Flask;Exploring+Agentic+AI%2C+LangGraph+%26+Production+RAG;MCA+Graduate+(7.96+CGPA)+%7C+Pune%2C+India" alt="Typing SVG" />
+    <img src="./header.svg" alt="Parshuram Panchal — Software Developer Terminal Banner" width="100%" />
   </a>
 </p>
 
@@ -73,6 +68,18 @@ class ParshuramPanchal:
 
 ---
 
+### 🐍 Live Contribution Snake
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/parshurampanchal/parshurampanchal/output/github-contribution-grid-snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/parshurampanchal/parshurampanchal/output/github-contribution-grid-snake.svg" />
+    <img alt="GitHub Contribution Grid Snake Animation" src="https://raw.githubusercontent.com/parshurampanchal/parshurampanchal/output/github-contribution-grid-snake.svg" width="100%" />
+  </picture>
+</p>
+
+---
+
 ### 🏆 Certifications & Recognition
 
 - 🥈 **Silver Position Award** — OJT Project Competition *(LatQuizAI)*
@@ -92,10 +99,6 @@ class ParshuramPanchal:
 
 <p align="center">
   <img src="https://streak-stats.demolab.com?user=parshurampanchal&theme=tokyonight&hide_border=true&background=0d1117&ring=aaff00&fire=00e5ff&currStreakLabel=aaff00" alt="GitHub Streak" />
-</p>
-
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=parshurampanchal&bg_color=0d1117&color=aaff00&line=00e5ff&point=e2e8f0&area=true&hide_border=true" width="100%" />
 </p>
 
 ---
